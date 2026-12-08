@@ -1,0 +1,36 @@
+{
+ "names": [
+  "SWISS LIFE AG",
+  "Swiss Life AG"
+ ],
+ "issuer": "SWISS LIFE AG",
+ "lei": "254900QBKK4WBSO3GE51",
+ "documents": [
+  {
+   "url": "https://www.swisslife.com/content/dam/com_rel/dokumente/bonds/2026/CH1515238389-prospectus-swiss-life-ag-chf-225-m-dated-hybrid-bond.pdf.pdf",
+   "date": "2026-01-22",
+   "type": "Standalone prospectus",
+   "kind": "base",
+   "status": "Standalone (not under programme)",
+   "check": "N/A",
+   "isins": [
+    "CH1515238389"
+   ]
+  }
+ ],
+ "bonds": {
+  "CH1515238389": {
+   "issue_date": "2026-01-23",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Standalone (not under programme)",
+   "bases": [
+    "https://www.swisslife.com/content/dam/com_rel/dokumente/bonds/2026/CH1515238389-prospectus-swiss-life-ag-chf-225-m-dated-hybrid-bond.pdf.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

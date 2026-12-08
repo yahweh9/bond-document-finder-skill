@@ -1,0 +1,61 @@
+{
+ "names": [
+  "ROYAL BK CANADA LONDON"
+ ],
+ "issuer": "ROYAL BK CANADA LONDON",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/european-senior-notes/Structured-Securities-Base-Prospectus-July-16-2024.pdf",
+   "date": "2024-07-16",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2858194157"
+   ]
+  },
+  {
+   "url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/european-senior-notes/1st-Structured-Securities-SP-(2024-Update)-(Q3-2024).pdf",
+   "date": "2024-09-02",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2858194157"
+   ]
+  },
+  {
+   "url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/XS2858194157.pdf",
+   "date": "2024-10-08",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "",
+   "isins": [
+    "XS2858194157"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2858194157": {
+   "issue_date": "2024-10-08",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.rbc.com/investor-relations/_assets-custom/pdf/european-senior-notes/Structured-Securities-Base-Prospectus-July-16-2024.pdf"
+   ],
+   "supps": [
+    "https://www.rbc.com/investor-relations/_assets-custom/pdf/european-senior-notes/1st-Structured-Securities-SP-(2024-Update)-(Q3-2024).pdf"
+   ],
+   "issue_docs": [
+    "https://www.rbc.com/investor-relations/_assets-custom/pdf/XS2858194157.pdf"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

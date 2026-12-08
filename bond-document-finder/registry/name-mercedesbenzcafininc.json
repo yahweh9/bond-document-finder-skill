@@ -1,0 +1,73 @@
+{
+ "names": [
+  "MERCEDES-BENZ CA FIN INC"
+ ],
+ "issuer": "MERCEDES-BENZ CA FIN INC",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/emtn/mercedes-benz-ir-emtn-base-prospectus-dated-may-16-2024.pdf",
+   "date": "2024-05-16",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2945652308"
+   ]
+  },
+  {
+   "url": "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/emtn/supplement-no-1-dated-august-6-2024-to-the-base-prospectus.pdf",
+   "date": "2024-08-06",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2945652308"
+   ]
+  },
+  {
+   "url": "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/emtn/supplement-no-2-dated-november-5-2024-to-the-base-prospectus.pdf",
+   "date": "2024-11-05",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2945652308"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=yM6PN6ZUfpDlbsMdjWRQwS0tv6LeR7LSZb+QeO5xBD2OIQ8AeO4BlbHq7Xbnp8SQh+dhG9Sl4cmLhKXlnoqJq+zIxOikNxyt5a0CY+HYxQUa2c8Ei35mwju0rU/6Yr7Rac0K2YaANj0MU5u3tKa3frJU/uQ5nu7bN90s/XFBuVFAwXRdlnGeJOrwsmbpmsphaCmx3/Z+fj2xJrgoER9r1Q==",
+   "date": "2024-11-22",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2945652308"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2945652308": {
+   "issue_date": "2024-11-22",
+   "issue_date_source": "LuxSE final terms date",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/emtn/mercedes-benz-ir-emtn-base-prospectus-dated-may-16-2024.pdf"
+   ],
+   "supps": [
+    "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/emtn/supplement-no-1-dated-august-6-2024-to-the-base-prospectus.pdf",
+    "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/emtn/supplement-no-2-dated-november-5-2024-to-the-base-prospectus.pdf"
+   ],
+   "issue_docs": [
+    "https://dl.luxse.com/dl?v=yM6PN6ZUfpDlbsMdjWRQwS0tv6LeR7LSZb+QeO5xBD2OIQ8AeO4BlbHq7Xbnp8SQh+dhG9Sl4cmLhKXlnoqJq+zIxOikNxyt5a0CY+HYxQUa2c8Ei35mwju0rU/6Yr7Rac0K2YaANj0MU5u3tKa3frJU/uQ5nu7bN90s/XFBuVFAwXRdlnGeJOrwsmbpmsphaCmx3/Z+fj2xJrgoER9r1Q=="
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

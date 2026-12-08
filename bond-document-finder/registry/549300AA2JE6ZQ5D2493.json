@@ -1,0 +1,129 @@
+{
+ "names": [
+  "AMERICAN MEDICAL SYST EU",
+  "American Medical Systems Europe B.V."
+ ],
+ "issuer": "AMERICAN MEDICAL SYST EU",
+ "lei": "549300AA2JE6ZQ5D2493",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm",
+   "date": "2025-02-18",
+   "type": "Base shelf prospectus (S-3ASR)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "XS3573007385",
+    "XS3573008607",
+    "XS3573008862",
+    "XS3573009167",
+    "XS3573009670",
+    "XS3577499059"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm",
+   "date": "2026-11-19",
+   "type": "Prospectus supplement (424B2)",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "PASS",
+   "isins": [
+    "XS3573007385",
+    "XS3573008607",
+    "XS3573008862",
+    "XS3573009167",
+    "XS3573009670",
+    "XS3577499059"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS3573009167": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+   ]
+  },
+  "XS3573008607": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+   ]
+  },
+  "XS3573009670": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+   ]
+  },
+  "XS3577499059": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+   ]
+  },
+  "XS3573007385": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+   ]
+  },
+  "XS3573008862": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465925014808/tm256313-1_s3asr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

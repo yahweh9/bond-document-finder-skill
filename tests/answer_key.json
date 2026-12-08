@@ -1,0 +1,677 @@
+{
+ "description": "Answer key: bonds whose base document was confirmed by reading final terms (check 1) or programme terms (check 2). expected_base_date is the document's own date; 'standalone' means no programme base applies.",
+ "entries": [
+  {
+   "isin": "XS2757509489",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-01-26",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2872164160",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-08-02",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2951388664",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-12-02",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2895708290",
+   "issuer": "AKADEMISKA HUS",
+   "run": 4,
+   "issue_date": "2024-09-05",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2024-05-23",
+   "expected_base_name": "Akademiska Hus EUR 4bn EMTN Programme Base Prospectus dated 23 May 2024",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2952519648",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-12-04",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2831546531",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-07-22",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2858194157",
+   "issuer": "ROYAL BK CANADA LONDON",
+   "run": 4,
+   "issue_date": "2024-10-08",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2024-07-16",
+   "expected_base_name": "RBC Structured Securities Base Prospectus dated 16 July 2024 (CBI-approved)",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2911755200",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-10-12",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2764459447",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-02-09",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2915431626",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-10-09",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2832868355",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-08-03",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2747049182",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-01-09",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2900268900",
+   "issuer": "INTL FINANCE CORP",
+   "run": 4,
+   "issue_date": "2024-09-13",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2023-10-03",
+   "expected_base_name": "A52515099 v0.0 IFC_2023 GMTN_Base Prospectus_vF_3 Oct 2023",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2900296869",
+   "issuer": "INTL FINANCE CORP",
+   "run": 4,
+   "issue_date": "2024-09-13",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2023-10-03",
+   "expected_base_name": "A52515099 v0.0 IFC_2023 GMTN_Base Prospectus_vF_3 Oct 2023",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2900404000",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-09-14",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2879821515",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-08-14",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2764855552",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-02-14",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2880660605",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-08-15",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2912261240",
+   "issuer": "EUROPEAN BK RECON & DEV",
+   "run": 4,
+   "issue_date": "2024-10-15",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2012-07-03",
+   "expected_base_name": "MTN OC_2012 update",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2916977049",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-10-15",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2918563144",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-10-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2919211594",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-10-16",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2767264638",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-02-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2857899582",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-07-16",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2917881810",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-10-16",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2920501868",
+   "issuer": "KOMMUNALBANKEN AS",
+   "run": 4,
+   "issue_date": "2024-10-16",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2024-03-21",
+   "expected_base_name": "BASE_PROSPECTUS_2024-03-21_08h45m59",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2798273764",
+   "issuer": "JBICooperation",
+   "run": 4,
+   "issue_date": "2024-04-09",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2024-04-09",
+   "expected_base_name": "JBIC base prospectus (Schedule B shelf), delivered with the 424B5 of 9 April 2024",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2961962318",
+   "issuer": "INTL FINANCE CORP",
+   "run": 4,
+   "issue_date": "2024-12-17",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2023-10-03",
+   "expected_base_name": "A52515099 v0.0 IFC_2023 GMTN_Base Prospectus_vF_3 Oct 2023",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2962112731",
+   "issuer": "EUROPEAN BK RECON & DEV",
+   "run": 4,
+   "issue_date": "2024-12-17",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2012-07-03",
+   "expected_base_name": "MTN OC_2012 update",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2964663442",
+   "issuer": "ITALY GOV'T INT BOND",
+   "run": 4,
+   "issue_date": "2024-12-18",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2024-12-13",
+   "expected_base_name": "Republic of Italy - DIP Update 2024 - Simplified Base Prospectus",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2838464746",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-09-23",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2919636410",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-10-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2901397245",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-09-18",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2905418591",
+   "issuer": "KOMMUNALBANKEN AS",
+   "run": 4,
+   "issue_date": "2024-09-19",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2024-03-21",
+   "expected_base_name": "BASE_PROSPECTUS_2024-03-21_08h45m59",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2965707370",
+   "issuer": "ITALY GOV'T INT BOND",
+   "run": 4,
+   "issue_date": "2024-12-20",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2024-12-13",
+   "expected_base_name": "Republic of Italy - DIP Update 2024 - Simplified Base Prospectus",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2840112796",
+   "issuer": "KOMMUNALBANKEN AS",
+   "run": 4,
+   "issue_date": "2024-10-09",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2024-03-21",
+   "expected_base_name": "BASE_PROSPECTUS_2024-03-21_08h45m59",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2943708383",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-11-20",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2883325768",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-08-21",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2944888804",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-11-21",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2944931406",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-11-21",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2852132401",
+   "issuer": "JBICooperation",
+   "run": 4,
+   "issue_date": "2024-07-09",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2024-07-09",
+   "expected_base_name": "JBIC base prospectus (Schedule B shelf), delivered with the 424B5 of 9 July 2024",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2945652308",
+   "issuer": "MERCEDES-BENZ CA FIN INC",
+   "run": 4,
+   "issue_date": "2024-11-22",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2024-05-16",
+   "expected_base_name": "Mercedes-Benz EUR 70bn EMTN Programme Base Prospectus dated 16 May 2024",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2924052868",
+   "issuer": "INTL FINANCE CORP",
+   "run": 4,
+   "issue_date": "2024-10-22",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2023-10-03",
+   "expected_base_name": "A52515099 v0.0 IFC_2023 GMTN_Base Prospectus_vF_3 Oct 2023",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2771423923",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-02-23",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2866190965",
+   "issuer": "AMERICAN HONDA FINANCE",
+   "run": 4,
+   "issue_date": "2024-07-17",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-08-11",
+   "expected_base_name": "AHFC Prospectus and Prospectus Supplement dated 11 August 2022 (Medium-Term Notes, Series A; S-3ASR 333-266775)",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2826719564",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-06-07",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2919903471",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-10-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2905562018",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-09-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2847890832",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-09-05",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2756387499",
+   "issuer": "AMERICAN HONDA FINANCE",
+   "run": 4,
+   "issue_date": "2024-01-24",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-08-11",
+   "expected_base_name": "AHFC Prospectus and Prospectus Supplement dated 11 August 2022 (Medium-Term Notes, Series A; S-3ASR 333-266775)",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2790873488",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-03-27",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2947191131",
+   "issuer": "KOMMUNALBANKEN AS",
+   "run": 4,
+   "issue_date": "2024-11-25",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2024-03-21",
+   "expected_base_name": "BASE_PROSPECTUS_2024-03-21_08h45m59",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2946719270",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-11-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2905588674",
+   "issuer": "INTL BK RECON & DEVELOP",
+   "run": 4,
+   "issue_date": "2024-09-25",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2021-09-24",
+   "expected_base_name": "IBRD_Prospectus_2021_FINAL",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2809179406",
+   "issuer": "INTL FINANCE CORP",
+   "run": 4,
+   "issue_date": "2024-04-23",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2023-10-03",
+   "expected_base_name": "A52515099 v0.0 IFC_2023 GMTN_Base Prospectus_vF_3 Oct 2023",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2809353522",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-04-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2793149050",
+   "issuer": "INTL FINANCE CORP",
+   "run": 4,
+   "issue_date": "2024-03-31",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2023-10-03",
+   "expected_base_name": "A52515099 v0.0 IFC_2023 GMTN_Base Prospectus_vF_3 Oct 2023",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2886173330",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-08-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2947956855",
+   "issuer": "OEKB OEST. KONTROLLBANK",
+   "run": 4,
+   "issue_date": "2024-11-26",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2007-02-12",
+   "expected_base_name": "OeKB Euroshelf Debt Issuance Programme Information Memorandum dated 12 February 2007 (guaranteed by the Republic of Austria)",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2886889315",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-08-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2770517022",
+   "issuer": "ASIAN DEVELOPMENT BANK",
+   "run": 4,
+   "issue_date": "2024-02-21",
+   "issue_date_source": "estimated from ISIN sequence",
+   "expected_base_date": "2020-12-09",
+   "expected_base_name": "ADB GMTN Program - Base Prospectus 9 Dec 2020",
+   "evidence": "sibling bond's final terms (same programme)"
+  },
+  {
+   "isin": "XS2849666941",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-08-26",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2892322061",
+   "issuer": "ASSA ABLOY AB",
+   "run": 4,
+   "issue_date": "2024-08-29",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2023-11-03",
+   "expected_base_name": "BASE_PROSPECTUS_2023-11-03_09h02m55",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS0461590712",
+   "issuer": "DEUTSCHE BANK AG",
+   "run": 4,
+   "issue_date": "2024-07-30",
+   "issue_date_source": "LuxSE final terms date",
+   "expected_base_date": "2023-09-01",
+   "expected_base_name": "Deutsche Bank AG Base Prospectus: Securities Note dated 1 September 2023 + Registration Document dated 4 May 2023 (X-markets)",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "XS2909825700",
+   "issuer": "NORDIC INVESTMENT BANK",
+   "run": 4,
+   "issue_date": "2024-09-30",
+   "issue_date_source": "issuer final terms / list",
+   "expected_base_date": "2022-12-22",
+   "expected_base_name": "NIB EMTN Programme Information Memorandum dated 22 December 2022",
+   "evidence": "own final terms"
+  },
+  {
+   "isin": "CH1512676904",
+   "issuer": "Cr\u00e9dit Agricole S.A.",
+   "run": 2,
+   "issue_date": "2026-01-22",
+   "issue_date_source": "SIX",
+   "expected_base_date": "2025-04-04",
+   "expected_base_name": "Cr\u00e9dit Agricole S.A. EMTN Base Prospectus (AMF 25-092)",
+   "evidence": "own final terms (Series 736)",
+   "note": "Date-only pick chose the retail EMTN Network base 2025-08-14 (AMF 25-344): wrong programme."
+  },
+  {
+   "isin": "CH1512676979",
+   "issuer": "Vonovia SE",
+   "run": 2,
+   "issue_date": "2026-01-23",
+   "issue_date_source": "SIX",
+   "expected_base_date": "standalone",
+   "expected_base_name": "Standalone Swiss prospectus (not under the DIP)",
+   "evidence": "check 2: DIP minimum denomination EUR 100,000 and no Swiss trading",
+   "note": "Date-only pick chose the EUR 40bn DIP base 2025-03-24: not a programme bond."
+  }
+ ]
+}

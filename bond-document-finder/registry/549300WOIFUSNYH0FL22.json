@@ -1,0 +1,45 @@
+{
+ "names": [
+  "UBS SWITZERLAND AG",
+  "UBS Switzerland AG"
+ ],
+ "issuer": "UBS SWITZERLAND AG",
+ "lei": "549300WOIFUSNYH0FL22",
+ "documents": [],
+ "bonds": {
+  "CH1512676912": {
+   "issue_date": "2026-01-15",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Exempt, not published (UBS covered bond page has investor reports only)",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "CH1512676920": {
+   "issue_date": "2026-01-15",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Exempt, not published (UBS covered bond page has investor reports only)",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "CH1512676938": {
+   "issue_date": "2026-01-15",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Exempt, not published (UBS covered bond page has investor reports only)",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

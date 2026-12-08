@@ -1,0 +1,256 @@
+{
+ "names": [
+  "NORDIC INVESTMENT BANK"
+ ],
+ "issuer": "NORDIC INVESTMENT BANK",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf",
+   "date": "2022-12-22",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2764855552",
+    "XS2771423923",
+    "XS2849666941",
+    "XS2909825700",
+    "XS2915431626",
+    "XS2916977049",
+    "XS2917881810",
+    "XS2919211594",
+    "XS2951388664"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/5d26b9c8409e92b925153774b882dd5536b1d247/1347-pricing-supplement-xs2764855552.pdf",
+   "date": "2024-02-14",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "",
+   "isins": [
+    "XS2764855552"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/f9da53ff38f1ac7166e8fcbadc4c49224f4fd917/1351-pricing-supplement-xs2771423923.pdf",
+   "date": "2024-02-23",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "ISIN in filename/link",
+   "check": "",
+   "isins": [
+    "XS2771423923"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/cf0554d47a5539f3b3f4ca75f40742fe19e11ed7/1394-pricing-supplement-xs2887886260-xs2849666941.pdf",
+   "date": "2024-08-26",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "ISIN in filename/link",
+   "check": "",
+   "isins": [
+    "XS2849666941"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/a644dc319ca9f26d3d5b48bbe1a420a3e0aea4c7/1413-pricing-supplement-xs2933470002-xs2909825700.pdf",
+   "date": "2024-09-30",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "ISIN in filename/link",
+   "check": "",
+   "isins": [
+    "XS2909825700"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/76b51c5c6163a57effabadb6aa5f11a2b201d7fd/1405-pricing-supplement-xs2915431626.pdf",
+   "date": "2024-10-09",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "ISIN in filename/link",
+   "check": "",
+   "isins": [
+    "XS2915431626"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/35b19592a11788aaf566dea423e29ece88e7be93/1406-bank-of-china-hkd500mm-3y-fxd-pricing-supplement-5.docx.pdf",
+   "date": "2024-10-15",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "Issuer list confirms ISIN",
+   "check": "",
+   "isins": [
+    "XS2916977049"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/102f570832ff82750c8a914aabd8f2e8d3c6a3c5/1407-pricing-supplement-xs2917881810.pdf",
+   "date": "2024-10-16",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "ISIN in filename/link",
+   "check": "",
+   "isins": [
+    "XS2917881810"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/d620cad748f5905fdc042609c8077fd159a17197/1410-pricing-supplement-xs2919211594.pdf",
+   "date": "2024-10-16",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "ISIN in filename/link",
+   "check": "",
+   "isins": [
+    "XS2919211594"
+   ]
+  },
+  {
+   "url": "https://www.nib.int/files/3ed4f28d5cb8216046abae7732d672322801b30f/1417-pricing-supplement-xs2951388664.pdf",
+   "date": "2024-12-02",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "",
+   "isins": [
+    "XS2951388664"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2951388664": {
+   "issue_date": "2024-12-02",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/3ed4f28d5cb8216046abae7732d672322801b30f/1417-pricing-supplement-xs2951388664.pdf"
+   ]
+  },
+  "XS2915431626": {
+   "issue_date": "2024-10-09",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/76b51c5c6163a57effabadb6aa5f11a2b201d7fd/1405-pricing-supplement-xs2915431626.pdf"
+   ]
+  },
+  "XS2764855552": {
+   "issue_date": "2024-02-14",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/5d26b9c8409e92b925153774b882dd5536b1d247/1347-pricing-supplement-xs2764855552.pdf"
+   ]
+  },
+  "XS2916977049": {
+   "issue_date": "2024-10-15",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/35b19592a11788aaf566dea423e29ece88e7be93/1406-bank-of-china-hkd500mm-3y-fxd-pricing-supplement-5.docx.pdf"
+   ]
+  },
+  "XS2919211594": {
+   "issue_date": "2024-10-16",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/d620cad748f5905fdc042609c8077fd159a17197/1410-pricing-supplement-xs2919211594.pdf"
+   ]
+  },
+  "XS2917881810": {
+   "issue_date": "2024-10-16",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/102f570832ff82750c8a914aabd8f2e8d3c6a3c5/1407-pricing-supplement-xs2917881810.pdf"
+   ]
+  },
+  "XS2771423923": {
+   "issue_date": "2024-02-23",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/f9da53ff38f1ac7166e8fcbadc4c49224f4fd917/1351-pricing-supplement-xs2771423923.pdf"
+   ]
+  },
+  "XS2849666941": {
+   "issue_date": "2024-08-26",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/cf0554d47a5539f3b3f4ca75f40742fe19e11ed7/1394-pricing-supplement-xs2887886260-xs2849666941.pdf"
+   ]
+  },
+  "XS2909825700": {
+   "issue_date": "2024-09-30",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://web.archive.org/web/20240409074628/https://www.nib.int/files/c10870cff4c871e00f102d898ae08eda9c38e89e/nib-mtn-2022-information-memorandum.pdf"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.nib.int/files/a644dc319ca9f26d3d5b48bbe1a420a3e0aea4c7/1413-pricing-supplement-xs2933470002-xs2909825700.pdf"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

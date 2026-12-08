@@ -1,0 +1,23 @@
+{
+ "names": [
+  "REPUBLIC OF AUSTRIA",
+  "Republik Österreich"
+ ],
+ "issuer": "REPUBLIC OF AUSTRIA",
+ "lei": "529900QWWUI4XRVR7I03",
+ "documents": [],
+ "bonds": {
+  "CH1522175699": {
+   "issue_date": "2026-01-29",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "No prospectus found (sovereign)",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

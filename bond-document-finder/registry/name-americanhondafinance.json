@@ -1,0 +1,74 @@
+{
+ "names": [
+  "AMERICAN HONDA FINANCE"
+ ],
+ "issuer": "AMERICAN HONDA FINANCE",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/864270/000119312522218699/d365278d424b5.htm",
+   "date": "2022-08-11",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2756387499",
+    "XS2866190965"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/864270/000119312524012986/d670059d424b2.htm",
+   "date": "2024-01-24",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2756387499"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/864270/000119312524180347/d857850d424b2.htm",
+   "date": "2024-07-17",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2866190965"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2866190965": {
+   "issue_date": "2024-07-17",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/864270/000119312522218699/d365278d424b5.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/864270/000119312524180347/d857850d424b2.htm"
+   ]
+  },
+  "XS2756387499": {
+   "issue_date": "2024-01-24",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/864270/000119312522218699/d365278d424b5.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/864270/000119312524012986/d670059d424b2.htm"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

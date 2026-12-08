@@ -1,0 +1,61 @@
+{
+ "names": [
+  "AKADEMISKA HUS"
+ ],
+ "issuer": "AKADEMISKA HUS",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://akademiskahus.se/siteassets/dokument/finansiella-dokument/emtn-prospekt/2024/emtn-base-prospectus-2024.pdf",
+   "date": "2024-05-23",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2895708290"
+   ]
+  },
+  {
+   "url": "https://akademiskahus.se/siteassets/dokument/finansiella-dokument/emtn-prospekt/2024/supplementary-prospectus-240710.pdf",
+   "date": "2024-07-10",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2895708290"
+   ]
+  },
+  {
+   "url": "https://akademiskahus.se/contentassets/324896cdc78240a2828522a1beed816b/240905-final-terms-300m-sek-20y-fxd.pdf",
+   "date": "2024-09-05",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "Matched by maturity",
+   "check": "",
+   "isins": [
+    "XS2895708290"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2895708290": {
+   "issue_date": "2024-09-05",
+   "issue_date_source": "issuer final terms / list",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://akademiskahus.se/siteassets/dokument/finansiella-dokument/emtn-prospekt/2024/emtn-base-prospectus-2024.pdf"
+   ],
+   "supps": [
+    "https://akademiskahus.se/siteassets/dokument/finansiella-dokument/emtn-prospekt/2024/supplementary-prospectus-240710.pdf"
+   ],
+   "issue_docs": [
+    "https://akademiskahus.se/contentassets/324896cdc78240a2828522a1beed816b/240905-final-terms-300m-sek-20y-fxd.pdf"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

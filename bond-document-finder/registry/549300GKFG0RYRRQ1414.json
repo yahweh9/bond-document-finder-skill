@@ -1,0 +1,73 @@
+{
+ "names": [
+  "DNB BANK ASA"
+ ],
+ "issuer": "DNB BANK ASA",
+ "lei": "549300GKFG0RYRRQ1414",
+ "documents": [
+  {
+   "url": "https://ir.dnb.no/sites/default/files/DNB%20EMTN%202026%20Update%20-%20Base%20Prospectus%20%5BFinal%20Version%5D.pdf",
+   "date": "2026-04-13",
+   "type": "Base prospectus",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "XS3581039107"
+   ]
+  },
+  {
+   "url": "https://ir.dnb.no/sites/default/files/DNB%20EMTN%20-%20First%20Supplement%20_Final_(129278448.4).pdf",
+   "date": "2026-09-03",
+   "type": "Supplement",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "XS3581039107"
+   ]
+  },
+  {
+   "url": "https://ir.dnb.no/sites/default/files/DNB%20EMTN%20-%20Second%20Supplement%20%5BFinal%20Draft%5D.pdf",
+   "date": "2026-11-16",
+   "type": "Supplement",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "N/A",
+   "isins": [
+    "XS3581039107"
+   ]
+  },
+  {
+   "url": "https://ir.dnb.no/sites/default/files/DNB%20EUR%20SP%20Drawdown%20-%20Final%20Terms%20_signed%2027112026.pdf",
+   "date": "2026-11-27",
+   "type": "Final terms",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "PASS",
+   "isins": [
+    "XS3581039107"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS3581039107": {
+   "issue_date": "2026-12-01",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://ir.dnb.no/sites/default/files/DNB%20EMTN%202026%20Update%20-%20Base%20Prospectus%20%5BFinal%20Version%5D.pdf"
+   ],
+   "supps": [
+    "https://ir.dnb.no/sites/default/files/DNB%20EMTN%20-%20First%20Supplement%20_Final_(129278448.4).pdf",
+    "https://ir.dnb.no/sites/default/files/DNB%20EMTN%20-%20Second%20Supplement%20%5BFinal%20Draft%5D.pdf"
+   ],
+   "issue_docs": [
+    "https://ir.dnb.no/sites/default/files/DNB%20EUR%20SP%20Drawdown%20-%20Final%20Terms%20_signed%2027112026.pdf"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

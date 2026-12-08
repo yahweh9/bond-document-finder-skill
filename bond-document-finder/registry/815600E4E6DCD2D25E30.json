@@ -1,0 +1,36 @@
+{
+ "names": [
+  "BANCO BPM SOCIETA' PER AZIONI",
+  "BANCO BPM SPA"
+ ],
+ "issuer": "BANCO BPM SOCIETA' PER AZIONI",
+ "lei": "815600E4E6DCD2D25E30",
+ "documents": [
+  {
+   "url": "https://gruppo.bancobpm.it/media/dlm_uploads/BPM-OBG2-Update-2026-Base-Prospectus130001302327.5.pdf",
+   "date": "2026-05-21",
+   "type": "Base prospectus (covered bonds, BPM Covered Bond 2)",
+   "kind": "base",
+   "status": "By date, programme fits",
+   "check": "PASS",
+   "isins": [
+    "IT0005786303"
+   ]
+  }
+ ],
+ "bonds": {
+  "IT0005786303": {
+   "issue_date": "2026-11-30",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "By date, programme fits",
+   "bases": [
+    "https://gruppo.bancobpm.it/media/dlm_uploads/BPM-OBG2-Update-2026-Base-Prospectus130001302327.5.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

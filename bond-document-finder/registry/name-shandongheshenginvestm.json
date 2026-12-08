@@ -1,0 +1,22 @@
+{
+ "names": [
+  "SHANDONG HESHENG INVESTM"
+ ],
+ "issuer": "SHANDONG HESHENG INVESTM",
+ "lei": "",
+ "documents": [],
+ "bonds": {
+  "XS2962742081": {
+   "issue_date": "2024-12-17",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Exempt, not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

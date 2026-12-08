@@ -1,0 +1,125 @@
+{
+ "names": [
+  "KOMMUNALBANKEN AS"
+ ],
+ "issuer": "KOMMUNALBANKEN AS",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://dl.luxse.com/dl?v=hgbLcjoTw5c3nM84ScB1t5WlamDfUYimwCcRwiUcbgkod0nZydef6mlFxO8OCokI3LShRL9eFHIn4SP21t7VumPgX7Ovsi0lzpZBLmo3zxAm2X+T+Sv/wcTSL02m7+Nzk4KJdKtdg+zv4Hus2e0clZV5wJUCLYRy/n/5aBCbZ/xGBvANdVkHISCsZaJspp4s",
+   "date": "2024-03-21",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2840112796",
+    "XS2905418591",
+    "XS2920501868",
+    "XS2947191131"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=NYtg5/El2jDT5hfEXsgXwPHZ7M1coSU5CxdMO2WfFvtnf0PU01qnHznLQX2lJwDITL6M6oODB14yZk41xOlmXacqbVk16ucWNp8xetgQ4eOtL7SMgerHBS/jP+bqwD6J2ugh/GlktFdi4HqMqLxBGMofKQ9GfyQ4EYp4aiAR5RHYLFzCtqDLTjM1hz4DdplxgOng+PEz438YCfrTBD62Zw==",
+   "date": "2024-09-19",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2905418591"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=SxfBZE/gXLGlSU5+Xnistm0lyzXHEQRO41AUgB43FZ2H/G5tVLuspOMIpcxIbUOCRNfuek0QTZ2XTkd9ChAXYB6NddaQeghUrvQnLHQDaLOX8LxfplgLYAB9HRn6zxu1io0NfGmB9yQQ9u+6IiqSKw9gqCyx2BBvFwGY0W9v2dKUXRk+md+XTbccwgNhwzeQ5tErKR+8KXeYWWuoenVOBQ==",
+   "date": "2024-10-16",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2920501868"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=uX42AY/M1LzZlnMZbG5Ntchur7FsgJj85G+W20q+vr2XKTsL6nySSrNzsKOPrckbCbLZFV/sekSjNF0Hz4an1e80cPQG7smcrtxGhAiGj6Wcyu5vWXk9SUWBzj1nAYbwdpJoRkZpJHHyHhnKZ3Q3umEDyZNqIOh5y8zdBS8xzYXCOe0jUMlYBgpVERY5+6wtyvi5xyGDpv4jHWy+xqRQrw==",
+   "date": "2024-11-25",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2947191131"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=j6uX1W7RqGL63U7I2nfEAxZHKw92IWeUL4VVbrJMdzvyVkVSUN/B/mcfSJJbu4vFKebRYkwRkrWBGBIFI7N/uFK4SiZEw6QIPdhESfyuCGxLIC/MPWPzvaxizre47tvQrTxEScnehp+tPyw8DnmJ2i+ELs7H2BQ0oRGAzBCJksLGyVkCXJ7uOkZ6FESEezlOaxeqT/TEyc8Km1QxKk4xtw==",
+   "date": "2026-09-07",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2905418591"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2920501868": {
+   "issue_date": "2024-10-16",
+   "issue_date_source": "LuxSE final terms date",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://dl.luxse.com/dl?v=hgbLcjoTw5c3nM84ScB1t5WlamDfUYimwCcRwiUcbgkod0nZydef6mlFxO8OCokI3LShRL9eFHIn4SP21t7VumPgX7Ovsi0lzpZBLmo3zxAm2X+T+Sv/wcTSL02m7+Nzk4KJdKtdg+zv4Hus2e0clZV5wJUCLYRy/n/5aBCbZ/xGBvANdVkHISCsZaJspp4s"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://dl.luxse.com/dl?v=SxfBZE/gXLGlSU5+Xnistm0lyzXHEQRO41AUgB43FZ2H/G5tVLuspOMIpcxIbUOCRNfuek0QTZ2XTkd9ChAXYB6NddaQeghUrvQnLHQDaLOX8LxfplgLYAB9HRn6zxu1io0NfGmB9yQQ9u+6IiqSKw9gqCyx2BBvFwGY0W9v2dKUXRk+md+XTbccwgNhwzeQ5tErKR+8KXeYWWuoenVOBQ=="
+   ]
+  },
+  "XS2905418591": {
+   "issue_date": "2024-09-19",
+   "issue_date_source": "LuxSE final terms date",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://dl.luxse.com/dl?v=hgbLcjoTw5c3nM84ScB1t5WlamDfUYimwCcRwiUcbgkod0nZydef6mlFxO8OCokI3LShRL9eFHIn4SP21t7VumPgX7Ovsi0lzpZBLmo3zxAm2X+T+Sv/wcTSL02m7+Nzk4KJdKtdg+zv4Hus2e0clZV5wJUCLYRy/n/5aBCbZ/xGBvANdVkHISCsZaJspp4s"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://dl.luxse.com/dl?v=NYtg5/El2jDT5hfEXsgXwPHZ7M1coSU5CxdMO2WfFvtnf0PU01qnHznLQX2lJwDITL6M6oODB14yZk41xOlmXacqbVk16ucWNp8xetgQ4eOtL7SMgerHBS/jP+bqwD6J2ugh/GlktFdi4HqMqLxBGMofKQ9GfyQ4EYp4aiAR5RHYLFzCtqDLTjM1hz4DdplxgOng+PEz438YCfrTBD62Zw==",
+    "https://dl.luxse.com/dl?v=j6uX1W7RqGL63U7I2nfEAxZHKw92IWeUL4VVbrJMdzvyVkVSUN/B/mcfSJJbu4vFKebRYkwRkrWBGBIFI7N/uFK4SiZEw6QIPdhESfyuCGxLIC/MPWPzvaxizre47tvQrTxEScnehp+tPyw8DnmJ2i+ELs7H2BQ0oRGAzBCJksLGyVkCXJ7uOkZ6FESEezlOaxeqT/TEyc8Km1QxKk4xtw=="
+   ]
+  },
+  "XS2840112796": {
+   "issue_date": "2024-10-09",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://dl.luxse.com/dl?v=hgbLcjoTw5c3nM84ScB1t5WlamDfUYimwCcRwiUcbgkod0nZydef6mlFxO8OCokI3LShRL9eFHIn4SP21t7VumPgX7Ovsi0lzpZBLmo3zxAm2X+T+Sv/wcTSL02m7+Nzk4KJdKtdg+zv4Hus2e0clZV5wJUCLYRy/n/5aBCbZ/xGBvANdVkHISCsZaJspp4s"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2947191131": {
+   "issue_date": "2024-11-25",
+   "issue_date_source": "LuxSE final terms date",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://dl.luxse.com/dl?v=hgbLcjoTw5c3nM84ScB1t5WlamDfUYimwCcRwiUcbgkod0nZydef6mlFxO8OCokI3LShRL9eFHIn4SP21t7VumPgX7Ovsi0lzpZBLmo3zxAm2X+T+Sv/wcTSL02m7+Nzk4KJdKtdg+zv4Hus2e0clZV5wJUCLYRy/n/5aBCbZ/xGBvANdVkHISCsZaJspp4s"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://dl.luxse.com/dl?v=uX42AY/M1LzZlnMZbG5Ntchur7FsgJj85G+W20q+vr2XKTsL6nySSrNzsKOPrckbCbLZFV/sekSjNF0Hz4an1e80cPQG7smcrtxGhAiGj6Wcyu5vWXk9SUWBzj1nAYbwdpJoRkZpJHHyHhnKZ3Q3umEDyZNqIOh5y8zdBS8xzYXCOe0jUMlYBgpVERY5+6wtyvi5xyGDpv4jHWy+xqRQrw=="
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

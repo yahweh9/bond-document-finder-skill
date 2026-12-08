@@ -1,0 +1,36 @@
+{
+ "names": [
+  "LANDSHYPOTEK BANK AB",
+  "Landshypotek Bank Aktiebolag"
+ ],
+ "issuer": "LANDSHYPOTEK BANK AB",
+ "lei": "5493004WUGGU2BQI7F14",
+ "documents": [
+  {
+   "url": "https://www.landshypotek.se/globalassets/dokument/finansiell-info/upplaningsprogram/landshypotek-bank-ab-publ---2026-nordic-mtn-base-prospectus-26-may-2026.pdf",
+   "date": "2026-05-26",
+   "type": "Base prospectus",
+   "kind": "base",
+   "status": "By date, programme fits",
+   "check": "PASS",
+   "isins": [
+    "SE0028000687"
+   ]
+  }
+ ],
+ "bonds": {
+  "SE0028000687": {
+   "issue_date": "2026-11-12",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "By date, programme fits",
+   "bases": [
+    "https://www.landshypotek.se/globalassets/dokument/finansiell-info/upplaningsprogram/landshypotek-bank-ab-publ---2026-nordic-mtn-base-prospectus-26-may-2026.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

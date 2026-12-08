@@ -1,0 +1,59 @@
+{
+ "names": [
+  "AGRICUL DEV BANK CHINA",
+  "中国农业发展银行"
+ ],
+ "issuer": "AGRICUL DEV BANK CHINA",
+ "lei": "300300C1020311000158",
+ "documents": [
+  {
+   "url": "https://dl.luxse.com/dl?v=b+8Ii+wwZuM9STtYglFRtzQmgnPbuTF8UbsWeps8Pc1d7sO9fRj5e0n2JS+qYbFG9kQSnS4koqsbA1ZluxjVDEsyqfSrPXkfl0hLrRl0mbmHiXyY2TZs8CkM61uRf1BFrhN2/YEdNoko1BByxDvByVrzPziBeU8ySnN6ccUxdKI=",
+   "date": "2026-11-24",
+   "type": "Offering circular (standalone)",
+   "kind": "base",
+   "status": "Standalone (not under programme)",
+   "check": "PASS",
+   "isins": [
+    "CND1000BLPT8"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=s7RlpQF1n19DdA459qnCHZ1QV0sXEoDTweYYtOAP9d8pwsXdWuqwqT4LCvHIo356djcTzifZLanO0k/9KtGhxvFAQo6UPkZEo8vpJBkaFZPe5hteRwUGja3M0uTBOGRWejHnylZj909GJkic0OpnPvc1BPE+gUhIxAFAJbIrSbw=",
+   "date": "2026-11-24",
+   "type": "Offering circular (standalone)",
+   "kind": "base",
+   "status": "Standalone (not under programme)",
+   "check": "PASS",
+   "isins": [
+    "HK0001376281"
+   ]
+  }
+ ],
+ "bonds": {
+  "HK0001376281": {
+   "issue_date": "2026-12-01",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Standalone (not under programme)",
+   "bases": [
+    "https://dl.luxse.com/dl?v=s7RlpQF1n19DdA459qnCHZ1QV0sXEoDTweYYtOAP9d8pwsXdWuqwqT4LCvHIo356djcTzifZLanO0k/9KtGhxvFAQo6UPkZEo8vpJBkaFZPe5hteRwUGja3M0uTBOGRWejHnylZj909GJkic0OpnPvc1BPE+gUhIxAFAJbIrSbw="
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "CND1000BLPT8": {
+   "issue_date": "2026-12-02",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Standalone (not under programme)",
+   "bases": [
+    "https://dl.luxse.com/dl?v=b+8Ii+wwZuM9STtYglFRtzQmgnPbuTF8UbsWeps8Pc1d7sO9fRj5e0n2JS+qYbFG9kQSnS4koqsbA1ZluxjVDEsyqfSrPXkfl0hLrRl0mbmHiXyY2TZs8CkM61uRf1BFrhN2/YEdNoko1BByxDvByVrzPziBeU8ySnN6ccUxdKI="
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

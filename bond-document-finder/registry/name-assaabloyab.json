@@ -1,0 +1,108 @@
+{
+ "names": [
+  "ASSA ABLOY AB"
+ ],
+ "issuer": "ASSA ABLOY AB",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://dl.luxse.com/dl?v=kMbRwddyHd5eXraurQP65/RZITWIaxG3y6X9n2UNm96jzf1dtPvZc8NxMjX58HK9Uwb7nSrNa6Le0mCpiIAKv9P0NBBxmWxGuYVLnIR5E6atg/dGnXTEo14OYx/X5t3Ajiw4H0jZtq3xnjza1ZRsQTC5EPvORqxYZqNHCK9RVy+uc7L3fVAIKgfq2DFzwE8M",
+   "date": "2023-11-03",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2892322061"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=YdLhtganYKP9IdoTSq3s0Cwfw/sI+rb7jQLgAtZTVqGMBC7+v94LR7p/wblfnX2el7bI6/6ny8MrbdMCe4X8O8ixzt6aWt3zvzCJ/j0CmCm3r4HM4H1GMjC8Da7k6USuQd1aUHOBKYeIAIhwsx6YJXwtTzSCbB5zEE6TrsLGj8uIvj5HY6puLWvtX/b79mA1",
+   "date": "2024-02-08",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2892322061"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=Gd/6E3uAH2nX4sIjnitJRfVSIV458dwX5a7wDlwZJMw82S+x26F1yMEJn3WIfk9VlXbKmC6ShLgGrZPdwIxGS6mWITkSOq/R8xQdsQcUdeEbXlSKzE/yNsQhVSj+8/09mg3x/xIGl7tT4sllCS748O13uTUOhocb1E7tkhpJK2rPR/pxIfhh6324zREfydVg",
+   "date": "2024-04-25",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2892322061"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=lWspzKv+QiiZJQYpGsbghyyO65cZLMcy6dfd58dv4ktILPjwGLNmuP76schcYLRkPRc436tYeXSHSJPV7+J7z9qJ6Ko/zQQ7wxPkUL0YYzXRfsE82thXZXrteTtjFiB4gdxQeYK0e8NdPUzEwzZMM/QQ41WNAze9+3vsxbbrKvi0r/rMYjwRTkdEuFDPIPgT",
+   "date": "2024-07-17",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS2892322061"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=Olec1/QjyZiOLdgKc7GyFZprT/jHHIj9cIsFhY/AgE05QzKe1JQigc2Ie2xldwijtuWe/E0040Lb25hPZaNmwk2Xjs8Z3C8eUwCQ77SXyfTsaxNm2e/Z7rF2KEa2SsE4f8SLA4YX2x269DKTDCTxBD7hgyEAm6hgzS1K1DFVBos1mgPm6arUvPA0Il16NZMiFYjFbHccqqDVzpxVArj/0A==",
+   "date": "2024-08-29",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS2892322061"
+   ]
+  },
+  {
+   "url": "https://www.assaabloy.com/group/en/documents/investors/debt/Offering%20Circular%206%20May%202026.pdf",
+   "date": "2026-05-06",
+   "type": "Base prospectus",
+   "kind": "base",
+   "status": "By date, programme fits",
+   "check": "PASS",
+   "isins": [
+    "XS3582584507"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2892322061": {
+   "issue_date": "2024-08-29",
+   "issue_date_source": "LuxSE final terms date",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://dl.luxse.com/dl?v=kMbRwddyHd5eXraurQP65/RZITWIaxG3y6X9n2UNm96jzf1dtPvZc8NxMjX58HK9Uwb7nSrNa6Le0mCpiIAKv9P0NBBxmWxGuYVLnIR5E6atg/dGnXTEo14OYx/X5t3Ajiw4H0jZtq3xnjza1ZRsQTC5EPvORqxYZqNHCK9RVy+uc7L3fVAIKgfq2DFzwE8M"
+   ],
+   "supps": [
+    "https://dl.luxse.com/dl?v=YdLhtganYKP9IdoTSq3s0Cwfw/sI+rb7jQLgAtZTVqGMBC7+v94LR7p/wblfnX2el7bI6/6ny8MrbdMCe4X8O8ixzt6aWt3zvzCJ/j0CmCm3r4HM4H1GMjC8Da7k6USuQd1aUHOBKYeIAIhwsx6YJXwtTzSCbB5zEE6TrsLGj8uIvj5HY6puLWvtX/b79mA1",
+    "https://dl.luxse.com/dl?v=Gd/6E3uAH2nX4sIjnitJRfVSIV458dwX5a7wDlwZJMw82S+x26F1yMEJn3WIfk9VlXbKmC6ShLgGrZPdwIxGS6mWITkSOq/R8xQdsQcUdeEbXlSKzE/yNsQhVSj+8/09mg3x/xIGl7tT4sllCS748O13uTUOhocb1E7tkhpJK2rPR/pxIfhh6324zREfydVg",
+    "https://dl.luxse.com/dl?v=lWspzKv+QiiZJQYpGsbghyyO65cZLMcy6dfd58dv4ktILPjwGLNmuP76schcYLRkPRc436tYeXSHSJPV7+J7z9qJ6Ko/zQQ7wxPkUL0YYzXRfsE82thXZXrteTtjFiB4gdxQeYK0e8NdPUzEwzZMM/QQ41WNAze9+3vsxbbrKvi0r/rMYjwRTkdEuFDPIPgT"
+   ],
+   "issue_docs": [
+    "https://dl.luxse.com/dl?v=Olec1/QjyZiOLdgKc7GyFZprT/jHHIj9cIsFhY/AgE05QzKe1JQigc2Ie2xldwijtuWe/E0040Lb25hPZaNmwk2Xjs8Z3C8eUwCQ77SXyfTsaxNm2e/Z7rF2KEa2SsE4f8SLA4YX2x269DKTDCTxBD7hgyEAm6hgzS1K1DFVBos1mgPm6arUvPA0Il16NZMiFYjFbHccqqDVzpxVArj/0A=="
+   ]
+  },
+  "XS3582584507": {
+   "issue_date": "",
+   "issue_date_source": "",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "By date, programme fits",
+   "bases": [
+    "https://www.assaabloy.com/group/en/documents/investors/debt/Offering%20Circular%206%20May%202026.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

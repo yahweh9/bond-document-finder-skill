@@ -1,0 +1,85 @@
+{
+ "names": [
+  "DEUTSCHE BANK AG"
+ ],
+ "issuer": "DEUTSCHE BANK AG",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://dl.luxse.com/dl?v=1nUc/EXmn6vS7x1NcrrQHKq2Nd4/EICNKYWWs6Mh7TcBp6W5JYfSS06IPWCDj0S0p8KW9vVOEfFeYeVQACXkvQ1JYOuc/g0D7RvadnvbLxNnBGBieb2Aj8vUrJ4VAeRV6OEq1GCw99kZqDk9lPE05jhDcGs6JN5xDa5VDt536PJjOgLfHhth8NMCg9nvp2CU",
+   "date": "2023-09-01",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS0461590712"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=JoGBgmpEUPWqz7b+FbVAlLTL/a7Rybn0tom65HIiZWnJ5zPAp+lkx+neruVz6iOpP06eudgicsBpXChWOheRlzgzsTn4Ue6HrmxSIFAgqzgJMEOE5YDaGzYWONN/X4T3sTfKLc4hxPgBrCwrYU6/lbomEiXA/sQ1v0AgQNL7wBHzER0soeyGVUfeD+Eu2FmmQl/8542g6LGpaalkC13fyA==",
+   "date": "2023-09-08",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS0461590712"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=y0VV173m+u6IwiRx7hjLPUCMyQHyGRwtW9Z/5wTkJYOXRpBRdQR6sl0ezHQsYp65RHAdm927CEnOyU3f02vsaptaQ8lK6gdHS2uR56GVMr30cwrmoLTDtMtJIbm4Y5C5+7gpwScShfncMWAuBIk4u1TZLYWt1SpWoNbIApzbHrSwzI7Q3L8aVWOPj26lEa6b",
+   "date": "2023-09-08",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS0461590712"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=tV8PmajwOeHqQ/5WZaWGJ2H+WAQFZjIxBxzeZCAmEtEmfxeC7G9HTmnu4sqyDwXhLmtX/5EEjtiUeyR5WnrCUAoibUNyCItV9Kj+6x7gtWsQ4QCSZ8fOYYG8mD/7oqv1ClKJstkNt5/8hShG8JZfcF3nR3GD0JuXDMf33EhtXkhZxOlwaTPviHjltsRhewWH",
+   "date": "2024-02-08",
+   "type": "Supplement (in force at issue)",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "",
+   "isins": [
+    "XS0461590712"
+   ]
+  },
+  {
+   "url": "https://dl.luxse.com/dl?v=NnalCDB7yXXlBOy56iHM333YRX/v4sR+hgA8o8qRpNgS57IXv34k74VppcQdRba2ICFCpipYjz3ZEsRut+qt5vAwO9P+NGPjffIOIWuGbFeJLDyGbMMMXVSmVW2P56qdFVVsW7LdiJUn1AZ/WT0Cf3aJXhp2N3kxhRd1jql4r7VCN+1TvHvFFMpuPiiMhargDLZBulG8hXFPUrYA37IhwA==",
+   "date": "2024-07-30",
+   "type": "Final terms / pricing supplement",
+   "kind": "issue",
+   "status": "",
+   "check": "",
+   "isins": [
+    "XS0461590712"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS0461590712": {
+   "issue_date": "2024-07-30",
+   "issue_date_source": "LuxSE final terms date",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://dl.luxse.com/dl?v=1nUc/EXmn6vS7x1NcrrQHKq2Nd4/EICNKYWWs6Mh7TcBp6W5JYfSS06IPWCDj0S0p8KW9vVOEfFeYeVQACXkvQ1JYOuc/g0D7RvadnvbLxNnBGBieb2Aj8vUrJ4VAeRV6OEq1GCw99kZqDk9lPE05jhDcGs6JN5xDa5VDt536PJjOgLfHhth8NMCg9nvp2CU"
+   ],
+   "supps": [
+    "https://dl.luxse.com/dl?v=y0VV173m+u6IwiRx7hjLPUCMyQHyGRwtW9Z/5wTkJYOXRpBRdQR6sl0ezHQsYp65RHAdm927CEnOyU3f02vsaptaQ8lK6gdHS2uR56GVMr30cwrmoLTDtMtJIbm4Y5C5+7gpwScShfncMWAuBIk4u1TZLYWt1SpWoNbIApzbHrSwzI7Q3L8aVWOPj26lEa6b",
+    "https://dl.luxse.com/dl?v=JoGBgmpEUPWqz7b+FbVAlLTL/a7Rybn0tom65HIiZWnJ5zPAp+lkx+neruVz6iOpP06eudgicsBpXChWOheRlzgzsTn4Ue6HrmxSIFAgqzgJMEOE5YDaGzYWONN/X4T3sTfKLc4hxPgBrCwrYU6/lbomEiXA/sQ1v0AgQNL7wBHzER0soeyGVUfeD+Eu2FmmQl/8542g6LGpaalkC13fyA==",
+    "https://dl.luxse.com/dl?v=tV8PmajwOeHqQ/5WZaWGJ2H+WAQFZjIxBxzeZCAmEtEmfxeC7G9HTmnu4sqyDwXhLmtX/5EEjtiUeyR5WnrCUAoibUNyCItV9Kj+6x7gtWsQ4QCSZ8fOYYG8mD/7oqv1ClKJstkNt5/8hShG8JZfcF3nR3GD0JuXDMf33EhtXkhZxOlwaTPviHjltsRhewWH"
+   ],
+   "issue_docs": [
+    "https://dl.luxse.com/dl?v=NnalCDB7yXXlBOy56iHM333YRX/v4sR+hgA8o8qRpNgS57IXv34k74VppcQdRba2ICFCpipYjz3ZEsRut+qt5vAwO9P+NGPjffIOIWuGbFeJLDyGbMMMXVSmVW2P56qdFVVsW7LdiJUn1AZ/WT0Cf3aJXhp2N3kxhRd1jql4r7VCN+1TvHvFFMpuPiiMhargDLZBulG8hXFPUrYA37IhwA=="
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,97 @@
+{
+ "names": [
+  "CREDIT AGRICOLE SA"
+ ],
+ "issuer": "CREDIT AGRICOLE SA",
+ "lei": "969500TJ5KRTCJQWXH05",
+ "documents": [
+  {
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0092/7D68EBD97382736CCD84DCD17AA9E69B787EAF93887F10861E5784909E929CB2.pdf",
+   "date": "2025-04-04",
+   "type": "Base prospectus",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "N/A",
+   "isins": [
+    "CH1512676904"
+   ]
+  },
+  {
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0154/E45A245701AD09122B2D951D389685FC11DC323CC7676F81AEA3AF0B538D2121.pdf",
+   "date": "2025-05-14",
+   "type": "Supplement",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "N/A",
+   "isins": [
+    "CH1512676904"
+   ]
+  },
+  {
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0343/C95D21573479CBB1E1C1C68DE0C32A2DD6A05B86C200681958A6F7C456D66ABC.pdf",
+   "date": "2025-08-14",
+   "type": "Supplement",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "N/A",
+   "isins": [
+    "CH1512676904"
+   ]
+  },
+  {
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0453/87715512EF3ED44B1BDD7F90BC7F6E3215F9FA2FBA98692515D3FF3A8863E498.pdf",
+   "date": "2025-11-21",
+   "type": "Supplement",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "N/A",
+   "isins": [
+    "CH1512676904"
+   ]
+  },
+  {
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0461/B194E64C09983C4AF55A26F7FC6BC47F9C4376939F5BEF9FA1747E763D186379.pdf",
+   "date": "2025-11-26",
+   "type": "Supplement",
+   "kind": "supp",
+   "status": "Named in final terms",
+   "check": "N/A",
+   "isins": [
+    "CH1512676904"
+   ]
+  },
+  {
+   "url": "https://www.credit-agricole.com/en/pdfPreview/208574",
+   "date": "2026-01-20",
+   "type": "Final terms",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "PASS",
+   "isins": [
+    "CH1512676904"
+   ]
+  }
+ ],
+ "bonds": {
+  "CH1512676904": {
+   "issue_date": "2026-01-22",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0092/7D68EBD97382736CCD84DCD17AA9E69B787EAF93887F10861E5784909E929CB2.pdf"
+   ],
+   "supps": [
+    "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0154/E45A245701AD09122B2D951D389685FC11DC323CC7676F81AEA3AF0B538D2121.pdf",
+    "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0343/C95D21573479CBB1E1C1C68DE0C32A2DD6A05B86C200681958A6F7C456D66ABC.pdf",
+    "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0453/87715512EF3ED44B1BDD7F90BC7F6E3215F9FA2FBA98692515D3FF3A8863E498.pdf",
+    "https://bdif.amf-france.org/back/api/v1/documents/2025/25-0461/B194E64C09983C4AF55A26F7FC6BC47F9C4376939F5BEF9FA1747E763D186379.pdf"
+   ],
+   "issue_docs": [
+    "https://www.credit-agricole.com/en/pdfPreview/208574"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

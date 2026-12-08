@@ -1,0 +1,49 @@
+{
+ "names": [
+  "REPUBLICA ORIENT URUGUAY",
+  "República Oriental del Uruguay"
+ ],
+ "issuer": "REPUBLICA ORIENT URUGUAY",
+ "lei": "549300RDR012H2V82H43",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/102385/000119312526463930/d187369dsba.htm",
+   "date": "2026-11-16",
+   "type": "Base prospectus (Schedule B registration)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "XS3577568986"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/102385/000119312526470478/d129703d424b5.htm",
+   "date": "2026-11-19",
+   "type": "Prospectus supplement (424B5)",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "PASS",
+   "isins": [
+    "XS3577568986"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS3577568986": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/102385/000119312526463930/d187369dsba.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/102385/000119312526470478/d129703d424b5.htm"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

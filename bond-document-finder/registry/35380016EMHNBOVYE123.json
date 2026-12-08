@@ -1,0 +1,36 @@
+{
+ "names": [
+  "ORIX CORP",
+  "オリックス株式会社"
+ ],
+ "issuer": "ORIX CORP",
+ "lei": "35380016EMHNBOVYE123",
+ "documents": [
+  {
+   "url": "https://links.sgx.com/FileOpen/Orix%20Corporation%20US$4bn%20EMTN%20Programme%20Update%20-%20Base%20Prospectus%20dated%2017%20July%202026.ashx?App=Prospectus&FileID=70554",
+   "date": "2026-07-17",
+   "type": "Base prospectus",
+   "kind": "base",
+   "status": "By date, programme fits",
+   "check": "PASS",
+   "isins": [
+    "XS3576810652"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS3576810652": {
+   "issue_date": "2026-11-24",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "By date, programme fits",
+   "bases": [
+    "https://links.sgx.com/FileOpen/Orix%20Corporation%20US$4bn%20EMTN%20Programme%20Update%20-%20Base%20Prospectus%20dated%2017%20July%202026.ashx?App=Prospectus&FileID=70554"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

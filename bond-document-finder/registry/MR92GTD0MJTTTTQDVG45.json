@@ -1,0 +1,101 @@
+{
+ "names": [
+  "SIMON PROPERTY GROUP LP",
+  "SIMON PROPERTY GROUP, L.P."
+ ],
+ "issuer": "SIMON PROPERTY GROUP LP",
+ "lei": "MR92GTD0MJTTTTQDVG45",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1022344/000110465921028513/tm217903-1_s3asr.htm",
+   "date": "2021-02-26",
+   "type": "Base shelf prospectus (S-3ASR, original issue)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "US828807DX23"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1022344/000110465923115724/tm2323576-2_424b5.htm",
+   "date": "2023-11-06",
+   "type": "Prospectus supplement (424B5, original issue)",
+   "kind": "issue",
+   "status": "Matched by maturity",
+   "check": "PASS",
+   "isins": [
+    "US828807DX23"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1022344/000110465926001109/tm2533394-2_posasr.htm",
+   "date": "2026-01-06",
+   "type": "Base shelf prospectus (POSASR)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "US828807DX23",
+    "US828807ED59"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1022344/000110465926106702/tm2624890-2_424b5.htm",
+   "date": "2026-09-09",
+   "type": "Prospectus supplement (424B5, original issue)",
+   "kind": "issue",
+   "status": "Matched by maturity",
+   "check": "PASS",
+   "isins": [
+    "US828807ED59"
+   ]
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1022344/000110465926131667/tm2629793-2_424b5.htm",
+   "date": "2026-11-23",
+   "type": "Prospectus supplement (424B5, reopening)",
+   "kind": "issue",
+   "status": "Matched by maturity",
+   "check": "PASS",
+   "isins": [
+    "US828807DX23",
+    "US828807ED59"
+   ]
+  }
+ ],
+ "bonds": {
+  "US828807ED59": {
+   "issue_date": "2026-09-30",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465926001109/tm2533394-2_posasr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465926106702/tm2624890-2_424b5.htm",
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465926131667/tm2629793-2_424b5.htm"
+   ]
+  },
+  "US828807DX23": {
+   "issue_date": "2023-11-09",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465921028513/tm217903-1_s3asr.htm",
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465926001109/tm2533394-2_posasr.htm"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465923115724/tm2323576-2_424b5.htm",
+    "https://www.sec.gov/Archives/edgar/data/1022344/000110465926131667/tm2629793-2_424b5.htm"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

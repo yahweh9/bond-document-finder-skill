@@ -1,0 +1,57 @@
+{
+ "names": [
+  "AUST & NZ BANKING GROUP",
+  "AUST & NZ BANKING GRP NY",
+  "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+ ],
+ "issuer": "AUST & NZ BANKING GROUP",
+ "lei": "JHE42UYNWWTJB8YTTU19",
+ "documents": [],
+ "bonds": {
+  "US05252BDZ94": {
+   "issue_date": "2026-11-20",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A-only / offering memorandum not public",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "US05252BE218": {
+   "issue_date": "2026-11-20",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A-only / offering memorandum not public",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "US05253JBB61": {
+   "issue_date": "2026-11-20",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A-only / offering memorandum not public",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "US05253JBA88": {
+   "issue_date": "2026-11-20",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A-only / offering memorandum not public",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

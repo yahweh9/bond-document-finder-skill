@@ -1,0 +1,22 @@
+{
+ "names": [
+  "JINAN URB CONST INTL INV"
+ ],
+ "issuer": "JINAN URB CONST INTL INV",
+ "lei": "",
+ "documents": [],
+ "bonds": {
+  "HK0001377966": {
+   "issue_date": "",
+   "issue_date_source": "",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Private placement / Chinese LGFV - not public",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

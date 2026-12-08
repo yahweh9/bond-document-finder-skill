@@ -1,0 +1,139 @@
+{
+ "names": [
+  "OEKB OEST. KONTROLLBANK"
+ ],
+ "issuer": "OEKB OEST. KONTROLLBANK",
+ "lei": "",
+ "documents": [
+  {
+   "url": "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf",
+   "date": "2007-02-12",
+   "type": "Base prospectus (in force at issue)",
+   "kind": "base",
+   "status": "Named in a sibling's final terms (same programme)",
+   "check": "",
+   "isins": [
+    "XS2764459447",
+    "XS2767264638",
+    "XS2809353522",
+    "XS2826719564",
+    "XS2905562018",
+    "XS2918563144",
+    "XS2919636410",
+    "XS2944888804",
+    "XS2947956855"
+   ]
+  }
+ ],
+ "bonds": {
+  "XS2764459447": {
+   "issue_date": "2024-02-09",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2918563144": {
+   "issue_date": "2024-10-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2767264638": {
+   "issue_date": "2024-02-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2919636410": {
+   "issue_date": "2024-10-16",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2944888804": {
+   "issue_date": "2024-11-21",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2826719564": {
+   "issue_date": "2024-06-07",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2905562018": {
+   "issue_date": "2024-09-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2809353522": {
+   "issue_date": "2024-04-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2947956855": {
+   "issue_date": "2024-11-26",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "Named in a sibling's final terms (same programme)",
+   "bases": [
+    "https://www.oekb.at/en/dam/jcr:54977999-ca97-409e-979f-ef91402fbdc9/OeKB-Information-Memorandum-2007.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

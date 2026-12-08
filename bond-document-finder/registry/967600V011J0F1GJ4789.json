@@ -1,0 +1,23 @@
+{
+ "names": [
+  "LAND BRANDENBURG",
+  "Ministerium der Finanzen des Landes Brandenburg"
+ ],
+ "issuer": "LAND BRANDENBURG",
+ "lei": "967600V011J0F1GJ4789",
+ "documents": [],
+ "bonds": {
+  "DE000A4DFC99": {
+   "issue_date": "2026-11-24",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "No prospectus (German state, sub-sovereign)",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

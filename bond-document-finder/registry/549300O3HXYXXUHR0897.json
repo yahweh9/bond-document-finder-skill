@@ -1,0 +1,36 @@
+{
+ "names": [
+  "KLARNA BANK AB",
+  "Klarna Bank AB"
+ ],
+ "issuer": "KLARNA BANK AB",
+ "lei": "549300O3HXYXXUHR0897",
+ "documents": [
+  {
+   "url": "https://s205.q4cdn.com/644747736/files/doc_downloads/BondsAndCapital/2026/02/Klarna-Bank-February-2026-Swedish-MTN-Base-Prospectus.pdf",
+   "date": "2026-02-04",
+   "type": "Base prospectus",
+   "kind": "base",
+   "status": "By date, programme fits",
+   "check": "PASS",
+   "isins": [
+    "SE0029503515"
+   ]
+  }
+ ],
+ "bonds": {
+  "SE0029503515": {
+   "issue_date": "2026-12-03",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 8 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "By date, programme fits",
+   "bases": [
+    "https://s205.q4cdn.com/644747736/files/doc_downloads/BondsAndCapital/2026/02/Klarna-Bank-February-2026-Swedish-MTN-Base-Prospectus.pdf"
+   ],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

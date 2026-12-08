@@ -1,0 +1,33 @@
+{
+ "names": [
+  "ASSEMBLIN CAVERION GROUP"
+ ],
+ "issuer": "ASSEMBLIN CAVERION GROUP",
+ "lei": "",
+ "documents": [],
+ "bonds": {
+  "XS2842976792": {
+   "issue_date": "2024-10-03",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A-only",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "XS2842976875": {
+   "issue_date": "2024-10-03",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A-only",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

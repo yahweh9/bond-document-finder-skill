@@ -1,0 +1,49 @@
+{
+ "names": [
+  "INTER-AMERICAN DEVEL BK",
+  "Inter-American Development Bank"
+ ],
+ "issuer": "INTER-AMERICAN DEVEL BK",
+ "lei": "VKU1UKDS9E7LYLMACP54",
+ "documents": [
+  {
+   "url": "https://www.iadb.org/document.cfm?id=EZSHARE-1177496895-332",
+   "date": "2020-07-28",
+   "type": "Base prospectus (Global Debt Program)",
+   "kind": "base",
+   "status": "Named in final terms",
+   "check": "PASS",
+   "isins": [
+    "CH1521313051"
+   ]
+  },
+  {
+   "url": "https://www.investegate.co.uk/announcement/rns/inter-american-development-bank--93th/issue-of-debt/9394657",
+   "date": "2026-01-22",
+   "type": "Pricing supplement",
+   "kind": "issue",
+   "status": "Exact (ISIN in doc)",
+   "check": "PASS",
+   "isins": [
+    "CH1521313051"
+   ]
+  }
+ ],
+ "bonds": {
+  "CH1521313051": {
+   "issue_date": "2026-01-29",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "Named in final terms",
+   "bases": [
+    "https://www.iadb.org/document.cfm?id=EZSHARE-1177496895-332"
+   ],
+   "supps": [],
+   "issue_docs": [
+    "https://www.investegate.co.uk/announcement/rns/inter-american-development-bank--93th/issue-of-debt/9394657"
+   ]
+  }
+ },
+ "updated": "2026-12-07"
+}

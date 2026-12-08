@@ -1,0 +1,22 @@
+{
+ "names": [
+  "HN XINHUI CONS INV"
+ ],
+ "issuer": "HN XINHUI CONS INV",
+ "lei": "",
+ "documents": [],
+ "bonds": {
+  "XS2946708075": {
+   "issue_date": "2024-11-24",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Exempt, not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

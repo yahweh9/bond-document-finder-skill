@@ -1,0 +1,56 @@
+{
+ "names": [
+  "UBS GROUP AG",
+  "UBS Group AG"
+ ],
+ "issuer": "UBS GROUP AG",
+ "lei": "549300SZJ9VS8SGXAN81",
+ "documents": [],
+ "bonds": {
+  "CH1512676888": {
+   "issue_date": "2026-01-13",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A/Reg S or private placement: offering memorandum not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "CH1512676896": {
+   "issue_date": "2026-01-13",
+   "issue_date_source": "FIRDS: first trade (no listing request)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A/Reg S or private placement: offering memorandum not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "USH42097FP77": {
+   "issue_date": "2026-01-08",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A/Reg S or private placement: offering memorandum not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  },
+  "USH42097FQ50": {
+   "issue_date": "2026-01-08",
+   "issue_date_source": "FIRDS: listing (issuer-requested)",
+   "run": "Run 9 (2026-12-07)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "144A/Reg S or private placement: offering memorandum not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,22 @@
+{
+ "names": [
+  "WEIFANG WATER INVESTMENT"
+ ],
+ "issuer": "WEIFANG WATER INVESTMENT",
+ "lei": "",
+ "documents": [],
+ "bonds": {
+  "XS2740127068": {
+   "issue_date": "2023-12-29",
+   "issue_date_source": "estimated from ISIN sequence",
+   "run": "Run 4 (2026-12-01)",
+   "added": "2026-12-07",
+   "status": "No base document found",
+   "reason": "Exempt, not published",
+   "bases": [],
+   "supps": [],
+   "issue_docs": []
+  }
+ },
+ "updated": "2026-12-07"
+}
