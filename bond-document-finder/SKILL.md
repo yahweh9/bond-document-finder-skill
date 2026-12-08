@@ -2,6 +2,7 @@
 name: "bond-document-finder"
 description: "Find a bond's base prospectus (version in force at issue, with supplements) and its final terms from an ISIN, CUSIP, company name or bond row; one bond or a list."
 disable-model-invocation: true
+model: claude-sonnet-5-5
 argument-hint: "What would you like to find?"
 
 ---
